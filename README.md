@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="wistoria(1).gif" alt="Banner Seam" width="85%">
+  <img src="wistoria (1).gif" alt="Banner Seam" width="85%">
 </p>
 
 <p align="center">
