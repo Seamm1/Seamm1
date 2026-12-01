@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="wistoria (1).gif" alt="Banner Seam" width="85%">
+  <img src="wistoria.gif" alt="Banner Seam" width="85%">
 </p>
 
 <p align="center">
@@ -17,7 +17,6 @@
 Saya tertarik pada pengolahan dan analisis data, serta bagaimana data dapat digunakan untuk menemukan informasi, membuat keputusan, dan memecahkan berbagai masalah. Saya terus mengembangkan kemampuan di bidang **teknologi, statistika, dan pemrograman**.
 
 - 📊 Sedang mendalami **distribusi sampling** dan **pengujian hipotesis**
-- 📝 Menulis eBook statistika dengan **R + Quarto**
 - 🌱 Ke depan ingin belajar visualisasi data dan *machine learning*
 
 ## 🛠️ Tech Stack
